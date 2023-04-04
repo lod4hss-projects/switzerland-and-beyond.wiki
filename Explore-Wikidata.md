@@ -1,6 +1,7 @@
 
 ## Queries for enriching existing data
 
+Federated queries to be executed on [the SPARQL endpoint of the project's repository](https://sparql.geovistory.org/api_v1_project_153).
 
 
 ### owl:sameAs entities
