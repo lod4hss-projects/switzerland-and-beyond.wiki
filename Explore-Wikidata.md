@@ -6,6 +6,8 @@ Federated queries to be executed on [the SPARQL endpoint of the project's reposi
 
 ### owl:sameAs entities
 
+Result: 3456 on April 4th
+
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -17,7 +19,8 @@ PREFIX time: <http://www.w3.org/2006/time#>
 PREFIX ontome: <https://ontome.net/ontology/>
 PREFIX geov: <http://geovistory.org/resource/>
 
-SELECT  ?dburi ?extUri
+SELECT ?subject ?dburi ?extUri
+# (COUNT(*) as ?eff)
 WHERE  {
 
   ?subject a ontome:c21 ;
