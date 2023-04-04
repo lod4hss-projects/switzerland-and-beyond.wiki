@@ -6,7 +6,7 @@ Federated queries to be executed on [the SPARQL endpoint of the project's reposi
 
 ### owl:sameAs entities
 
-Result: 3456 on April 4th
+Result: 3456 on April 4th, 2023
 
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
