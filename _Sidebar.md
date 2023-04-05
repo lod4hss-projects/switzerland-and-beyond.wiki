@@ -1,6 +1,6 @@
 
 
-# SPARQL Queries
+## SPARQL Queries
 
 [Queries](queries.md)
 
