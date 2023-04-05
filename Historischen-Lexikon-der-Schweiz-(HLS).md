@@ -82,7 +82,7 @@ WHERE {
 GROUP BY ?p ?propLabel
 ORDER BY DESC(?freq)
 ```
-Humans, but timeout
+Humans (time-out risk)
 ```SPARQL
 SELECT ?p (count(*) as ?freq) ?propLabel
 WHERE {
