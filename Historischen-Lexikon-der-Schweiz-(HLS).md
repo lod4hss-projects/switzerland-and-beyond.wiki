@@ -65,4 +65,19 @@ wd:Q486972 | human settlement | 311
 wd:Q13417114 | noble family | 218
 
 
+### Get all the properties of humans with counts
 
+```SPARQL
+SELECT ?p ?pLabel (count(*) as ?freq)
+WHERE {
+  ?s wdt:P902 ?item;
+     wdt:P31 wd:Q5;
+     ?p ?o.
+  
+  FILTER(STRSTARTS(STR(?p), "http://www.wikidata.org/prop/direct/"))                         
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". 
+                         }
+}
+GROUP BY ?p ?pLabel
+ORDER BY DESC(?freq)
+```
