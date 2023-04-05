@@ -10,4 +10,4 @@ The goal of this project is to demonstrate the interconnectedness of digitally p
 
 ## Project documentation
 
-[SPARQL Queries](sparql/queries.md)
+[SPARQL Queries](sparql/queries)
