@@ -32,7 +32,7 @@ identifier in HDS/HLS/DHS/DSS: Historical Dictionary of Switzerland (Q642074)
 
 With this query you learn that on 5 April 2023 there are **34810** HLS entities in Wikidata:
 
-```
+```SPARQL
 SELECT (count(*) as ?freq)
 WHERE {
   ?s wdt:P902 ?item
@@ -40,7 +40,29 @@ WHERE {
 ```
 
 
+With this query you learn that there are 1481 classes or types of individuals, the most frequent being humans, municipalities, families and villages:
 
+```SPARQL
+SELECT ?type ?typeLabel (count(*) as ?freq)
+WHERE {
+  ?s wdt:P902 ?item;
+     wdt:P31 ?type.
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+}
+GROUP BY ?type ?typeLabel
+ORDER BY DESC(?freq)
+```
+The first senven lines:
+
+type | typeLabel | freq
+-- | -- | --
+wd:Q5 | human | 23825
+wd:Q70208 | municipality of Switzerland | 3286
+wd:Q8436 | family | 2350
+wd:Q685309 | former municipality of Switzerland | 1242
+wd:Q532 | village | 746
+wd:Q486972 | human settlement | 311
+wd:Q13417114 | noble family | 218
 
 
 
