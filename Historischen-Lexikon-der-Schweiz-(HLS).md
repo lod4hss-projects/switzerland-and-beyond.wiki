@@ -65,19 +65,33 @@ wd:Q486972 | human settlement | 311
 wd:Q13417114 | noble family | 218
 
 
-### Get all the properties of humans with counts
+
+###  Get all the properties of humans with counts
+
+Families
 
 ```SPARQL
-SELECT ?p ?pLabel (count(*) as ?freq)
+SELECT ?p (count(*) as ?freq) ?propLabel
 WHERE {
   ?s wdt:P902 ?item;
-     wdt:P31 wd:Q5;
+     wdt:P31 wd:Q13417114; # family
      ?p ?o.
-  
-  FILTER(STRSTARTS(STR(?p), "http://www.wikidata.org/prop/direct/"))                         
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". 
-                         }
+   FILTER(!CONTAINS(STR(?p), "prop/P") && !CONTAINS(STR(?p), "prop/direct-n"))    
+  OPTIONAL {?prop wikibase:directClaim ?p . ?prop rdfs:label ?propLabel.  filter(lang(?propLabel) = "en")}.
 }
-GROUP BY ?p ?pLabel
+GROUP BY ?p ?propLabel
+ORDER BY DESC(?freq)
+```
+Humans, but timeout
+```SPARQL
+SELECT ?p (count(*) as ?freq) ?propLabel
+WHERE {
+  ?s wdt:P902 ?item;
+     wdt:P31 wd:Q5; # family
+     ?p ?o.
+   FILTER(!CONTAINS(STR(?p), "prop/P") && !CONTAINS(STR(?p), "prop/direct-n"))    
+  OPTIONAL {?prop wikibase:directClaim ?p . ?prop rdfs:label ?propLabel.  filter(lang(?propLabel) = "en")}.
+}
+GROUP BY ?p ?propLabel
 ORDER BY DESC(?freq)
 ```
