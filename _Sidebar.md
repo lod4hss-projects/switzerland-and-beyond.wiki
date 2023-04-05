@@ -2,6 +2,6 @@
 
 ## SPARQL Queries
 
-[Queries](queries.md)
+[Queries](queries)
 
-[Explore Wikidata](explore-wikidata.md)
+[Explore Wikidata](explore-wikidata)
