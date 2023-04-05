@@ -1,6 +1,6 @@
 ## HLS Opendata
 
-On this page are listed the different files that can be downloaded, an notably the:
+On this page are listed different files that can be downloaded, an notably the:
 
 * [GND Beacon file](https://hls-dhs-dss.ch/download/OpenDataFiles/WebHome/BEACON-GND-HLS.txt?rev=1.60) (26274 entries - upload date: 03/04/2023)
 * [VIAF Beacon file](https://hls-dhs-dss.ch/download/OpenDataFiles/WebHome/BEACON-VIAF-HLS.txt?rev=1.60) (22211 entries - upload date: 03/04/2023)
@@ -22,7 +22,11 @@ SELECT ?p ?item ?itemLabel WHERE {
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 }
 ``` 
-
+You'll find relevant properties having the meaning of generic _owl:sameAs_ but expressed with Wikidata properties: 
+* [wdt:P902](http://www.wikidata.org/prop/direct/P902) 003742 : 
+identifier in HDS/HLS/DHS/DSS: Historical Dictionary of Switzerland (Q642074)
+* [wdt:P1871](http://www.wikidata.org/prop/direct/P1871) cnp02100504 : identifier in the Consortium of European Research Libraries Thesaurus (CERL)
+* [wdt:P227](http://www.wikidata.org/prop/direct/P227)	1049972503 : GND ID 
 
 
 
