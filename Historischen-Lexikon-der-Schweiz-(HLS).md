@@ -8,3 +8,10 @@ On this page are listed the different files that can be downloaded, an notably t
 License: CC-0
 
 Format: [BEACON](https://meta.wikimedia.org/wiki/Dynamic_links_to_external_resources)
+
+For instance, consider this entry: "1049972503|Acklin, Peter (1821 - 1879)|http://hls-dhs-dss.ch/articles/003742/"
+
+You can look for this ID number 1049972503 in Wikidata and you'll reach this page:  [Peter Acklin (Q78056619)](https://www.wikidata.org/wiki/Q78056619)
+
+
+
