@@ -27,6 +27,18 @@ You'll find relevant properties having the meaning of generic _owl:sameAs_ but e
 identifier in HDS/HLS/DHS/DSS: Historical Dictionary of Switzerland (Q642074)
 * [wdt:P1871](http://www.wikidata.org/prop/direct/P1871) cnp02100504 : identifier in the Consortium of European Research Libraries Thesaurus (CERL)
 * [wdt:P227](http://www.wikidata.org/prop/direct/P227)	1049972503 : GND ID 
+* [wdt:P214](http://www.wikidata.org/prop/direct/P214)	308191123 : VIAF ID
+
+
+With this query you learn that on 5 April 2023 there are **34810** HLS entities in Wikidata:
+
+```
+SELECT (count(*) as ?freq)
+WHERE {
+  ?s wdt:P902 ?item
+}
+```
+
 
 
 
