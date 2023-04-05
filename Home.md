@@ -8,6 +8,3 @@ For the history of Switzerland, an abundance of source material, information abo
 The goal of this project is to demonstrate the interconnectedness of digitally provided data sets and looming insights in the past of Switzerland but also other subject and topics.
 
 
-## Project documentation
-
-[SPARQL Queries](sparql/queries)
