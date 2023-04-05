@@ -5,4 +5,4 @@
 
 [Explore Wikidata](explore-wikidata)
 
-[Enrich Existing Data](enrich-existing-data)
+[Historischen Lexikon der Schweiz (HLS)](Historischen-Lexikon-der-Schweiz-(HLS))
