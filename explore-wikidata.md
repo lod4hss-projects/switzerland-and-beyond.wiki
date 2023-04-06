@@ -38,7 +38,10 @@ LIMIT 10
 
 ### Some entities have an issue: too many properties
 
-9 such entities on 6 April 2023 : they need a specific treatment
+9 such entities on 6 April 2023 : these need a specific treatment
+
+[geov:i26164](http://geovistory.org/resource/i26164),[geov:i27011](http://geovistory.org/resource/i27011),[geov:i27108](http://geovistory.org/resource/i27108),[geov:i25997](http://geovistory.org/resource/i25997),[geov:i26008](http://geovistory.org/resource/i26008),[geov:i26380](http://geovistory.org/resource/i26380),[geov:i26788](http://geovistory.org/resource/i26788),[geov:i27171](http://geovistory.org/resource/i27171),[geov:i27370](http://geovistory.org/resource/i27370)
+
  
 ```SPARQL
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
