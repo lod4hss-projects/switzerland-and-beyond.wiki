@@ -87,7 +87,7 @@ Humans (time-out risk)
 SELECT ?p (count(*) as ?freq) ?propLabel
 WHERE {
   ?s wdt:P902 ?item;
-     wdt:P31 wd:Q5; # family
+     wdt:P31 wd:Q5; # human
      ?p ?o.
    FILTER(!CONTAINS(STR(?p), "prop/P") && !CONTAINS(STR(?p), "prop/direct-n"))    
   OPTIONAL {?prop wikibase:directClaim ?p . ?prop rdfs:label ?propLabel.  filter(lang(?propLabel) = "en")}.
