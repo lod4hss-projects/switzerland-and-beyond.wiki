@@ -12,6 +12,23 @@ ID points to HLS-id (in the example, see [https://hls-dhs-dss.ch/de/articles/**0
 
 SSRQ ids should be kept, if possible (allows for later checking).
 
+**places.xml**:
+Contains places mentioned in SSRQ sources (not only Switzerland), including spelling variations.
+
+In <bibl> block, references (in the sense of "same as") refer to external sources, incl. HLS and GND.
+
+Example:
+`<bibl>
+      <idno type="HLS">11595</idno>
+      <idno type="TGN">fehlt</idno>
+      <idno type="GND">104405929X</idno>
+      <idno type="ortsnamen.ch">803387664</idno>
+    </bibl>`
+
+No geo coordinates provided (directly, could be derived via HLS/GND/ortsnamen.ch).
+
+_Discuss priority._
+
 **keywords_lemmas.XML**:
 - not our focus at the moment
 
