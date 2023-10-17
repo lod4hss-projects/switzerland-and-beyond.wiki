@@ -13,7 +13,7 @@ Looking at the data, porperties (and paths) linking persons and organizations ha
 Hence the request to fetch (on https://dbpedia.org/sparql/) them:
 
 ```sparql
-SELECT ?uri_person ?uri_personLabel ?uri_employer ?uri_employerLabel ?uri_institution ?uri_institutionLabel ?uri_organization ?uri_organizationLabel
+    SELECT ?uri_person ?uri_personLabel ?uri_employer ?uri_employerLabel ?uri_institution ?uri_institutionLabel ?uri_organization ?uri_organizationLabel ?uri_organization2 ?uri_organization2Label
     WHERE {
         ?uri_person wdt:P31 wd:Q5 .
         ?uri_person wdt:P902 ?hls_id .
@@ -31,6 +31,11 @@ SELECT ?uri_person ?uri_personLabel ?uri_employer ?uri_employerLabel ?uri_instit
         optional {           
             ?uri_person wdt:P463 ?uri_organization .
             ?uri_organization wdt:P31 wd:Q43229 .
+        }
+
+        optional {
+            ?uri_person wdt:P39 ?position .
+            ?position wdt:P361 ?uri_organization2
         }
 
         SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
