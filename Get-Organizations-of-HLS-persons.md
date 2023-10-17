@@ -35,7 +35,8 @@ Hence the request to fetch (on https://dbpedia.org/sparql/) them:
 
         optional {
             ?uri_person wdt:P39 ?position .
-            ?position wdt:P361 ?uri_organization2
+            ?position wdt:P361 ?uri_organization2 .
+            ?uri_organization2 wdt:P31 wd:Q43229 .
         }
 
         SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
