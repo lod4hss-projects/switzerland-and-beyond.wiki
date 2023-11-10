@@ -35,3 +35,91 @@ _Discuss priority._
 
 
 To be further elaborated (by TH).
+
+**tags //pers:**
+
+**_addname_**:
+Contains an additional name component (name suffix).
+Examples: «Meier von Altstätten», «der Ältere».
+
+**_birth_**:
+Date or year of birth of a person.
+Within the organization view on the SSRQ website, the first_mention and birth tags are merged in the person table, with birth being specifically denoted by the * symbol.
+
+**_death_**:
+Date or year of birth death of a person.
+Within the organization view on the SSRQ website, the last_mention and death tags are merged in the person table, with death being specifically denoted by the † symbol.
+
+**_family_**:
+Contains all information about an organization (for the different types of organizations, see org_type).
+
+**_feast_day_**:
+Date of a saint's day.
+
+**_first_mention_**:
+First mention of an organization or a person in the source material.
+Within the organization view on the SSRQ website, the first_mention and birth tags are merged in the person table, with birth being specifically denoted by the * symbol.
+
+**_forename_**:
+Forenames (first names/baptismal names).
+Is always given. NN (non nominant) serves as a substitute for missing forenames.
+
+**_genname_**:
+Contains a roman numeral used to distinguish otherwise similar names (nobles of the same family, rulers, etc.).
+Attention: «der Jüngere» or «der Ältere» have been tagged as addname.
+
+**_hist_**:
+Contains tags that describe the history of the XML (date, user, etc.)
+
+**_last_mention_**:
+Last mention of an organization or a person in the source material.
+Within the organization view on the SSRQ website, the last_mention and death tags are merged in the person table, with death being specifically denoted by the † symbol.
+
+**_marital_status_**:
+This status indicates whether a person was married («m»), unmarried («s») or part of the clergy («p»).
+Within the person view on the SSRQ website, ⚭ stands for married, * represents unmarried, and Geistl. signifies part of the clergy.
+Women who married during their lifetime and changed their last names as a result are recorded under both standard names, thus appearing once as unmarried and once as married. The same applies to individuals who, over the course of their lives, entered the clergy and accordingly changed their status.
+
+**_namelink_**:
+Contains a connecting phrase or link used within a name (attached to a place of origin/a place).
+Examples: «de», «von», «da».
+
+**_org_type_**:
+Defines the type of organization.
+Organizations include:
+Bevölkerungsgruppe
+Bruderschaft
+Bürgermeister und Rat
+Bürgerschaft
+Eidgenossenschaft bzw. Gruppe von eidgenössischen Orten
+Eigentümerschaft
+Familie
+Heiligenverband/Heiligengruppe
+Herrschaftsverband
+Kirchgenossenschaft/Pfarrei
+Klosterkonvent
+Kommission
+Handelsgesellschaft
+Nachbarschaft
+Nutzungsgemeinschaft
+Orden
+Rat
+Schützengesellschaft
+Stiftung
+Steuergenossenschaft
+Zunft
+
+**_location_**:
+Relates to an entry concerning a person's place of residence or place of origin.
+
+**_rolename_**:
+Contains a name component which indicates that the referent has a particular role or position in society, such as a title.
+Examples: «Graf», «Ritter», «Doktor».
+
+**_sex_**:
+Gender of a person, with the value 1 denoting male and the value 2 representing female.
+
+**_surname_**:
+Contains a family (inherited) name, as opposed to a given, baptismal, or nick name.
+Is always given. NN (non nominant) serves as a substitute for missing surnames.
+Abbots can adopt the name of their monastery as their surname (e.g. Wernher Pfäfers).
